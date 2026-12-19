@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FauriPrint – CE-100 ICT Project Overview</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1a202c; line-height: 1.6; }
+    header { background: #1B365D; color: #fff; padding: 2.5rem 1.5rem; text-align: center; }
+    header h1 { margin: 0 0 0.4rem; font-size: 2.2rem; }
+    header p { margin: 0; opacity: 0.9; font-size: 1.05rem; }
+    main { max-width: 920px; margin: 2rem auto; padding: 0 1.2rem; }
+    section { background: #fff; padding: 1.6rem; border-radius: 10px; margin-bottom: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+    h2 { color: #1B365D; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.4rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+    .card { background: #edf2f7; padding: 1rem; border-radius: 8px; }
+    img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #cbd5e0; }
+    .btn { display: inline-block; background: #1B365D; color: #fff; padding: 0.65rem 1.2rem; text-decoration: none; border-radius: 6px; margin: 0.4rem 0.5rem 0 0; font-weight: bold; }
+    .btn:hover { background: #2c5282; }
+    footer { text-align: center; padding: 1.5rem; color: #4a5568; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FauriPrint</h1>
+    <p>CE-100 ICT Mini-Project | Department of Mechatronics Engineering | Air University (Fall 2026)</p>
+  </header>
+  <main>
+    <section>
+      <h2>Project Overview</h2>
+      <p><strong>FauriPrint</strong> is a low-cost, Wi-Fi-enabled ESP32 ICT system that processes remote user requests via cloud services, logs data online, and uses SG90 servo motor(s) for automated physical actuation.</p>
+    </section>
+    <section>
+      <h2>System Block Diagram</h2>
+      <img src="fauriprint_block_diagram.png" alt="FauriPrint ICT System Block Diagram" />
+    </section>
+    <section>
+      <h2>Key Components</h2>
+      <div class="grid">
+        <div class="card"><strong>Controller</strong><br>ESP32 (2.4 GHz Wi-Fi, dual-core, PWM)</div>
+        <div class="card"><strong>Actuator</strong><br>SG90 Micro Servo (5V external rail)</div>
+        <div class="card"><strong>Cloud Platform</strong><br>ThingSpeak / Firebase / MQTT / Sheets</div>
+        <div class="card"><strong>Input Interface</strong><br>Web Page / Sensor / Pushbutton</div>
+      </div>
+    </section>
+    <section>
+      <h2>Team Members</h2>
+      <ul>
+        <li><strong>Member 1 Name (Roll No.)</strong> – Team Lead</li>
+        <li><strong>Member 2 Name (Roll No.)</strong> – Project Manager</li>
+        <li><strong>Member 3 Name (Roll No.)</strong> – Technical Integrator &amp; Tester</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Project Links</h2>
+      <a class="btn" href="https://github.com/yourusername/FauriPrint-CE100-ICT" target="_blank">GitHub Repository</a>
+      <a class="btn" href="FauriPrint_CE100_ICT_Final_Report_v2.docx" target="_blank">Final Report (DOCX)</a>
+      <a class="btn" href="https://youtu.be/REPLACE_WITH_LINK" target="_blank">YouTube Presentation</a>
+    </section>
+  </main>
+  <footer>&copy; 2026 FauriPrint Team – Air University, Islamabad</footer>
+</body>
+</html>
