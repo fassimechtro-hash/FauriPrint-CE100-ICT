@@ -1,0 +1,37 @@
+// FauriPrint ESP32 Receiver
+// Matches app.py: serial.Serial(ESP32_PORT, 115200) sending b"PRINT\n"
+
+#define LED_PIN 2      // Built-in blue LED on most ESP32 boards
+#define RELAY_PIN 26   // Optional: change to the GPIO pin for your relay/buzzer
+
+String inputString = "";
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(LED_PIN, OUTPUT);
+  pinMode(RELAY_PIN, OUTPUT);
+  digitalWrite(LED_PIN, LOW);
+  digitalWrite(RELAY_PIN, LOW);
+  Serial.println("FauriPrint ESP32 Ready!");
+}
+
+void loop() {
+  while (Serial.available()) {
+    char c = (char)Serial.read();
+    if (c == '\n') {
+      inputString.trim();
+      if (inputString == "PRINT") {
+        // Trigger LED & optional relay/buzzer for 2 seconds
+        digitalWrite(LED_PIN, HIGH);
+        digitalWrite(RELAY_PIN, HIGH);
+        delay(2000);
+        digitalWrite(LED_PIN, LOW);
+        digitalWrite(RELAY_PIN, LOW);
+        Serial.println("OK");
+      }
+      inputString = "";
+    } else {
+      inputString += c;
+    }
+  }
+}
